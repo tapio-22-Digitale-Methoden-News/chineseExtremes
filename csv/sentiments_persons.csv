@@ -759,10 +759,10 @@ Zhu 22 Township Road,Zhu 22 Township Road,PERSON,-0.2,0.0,en,1.0
 Gao Junwei｜Fosun,Gao Junwei｜Fosun,PERSON,0.0,0.13333333333333333,en,1.0
 Louis Vuitton,Louis Vuitton,PERSON,0.0625,0.5,en,1.0
 Tianya Shen,Tianya Shen,PERSON,0.525,0.8,en,1.0
+Liang Hao｜Executive,Liang Hao｜Executive,PERSON,0.0,0.13333333333333333,en,1.0
 Zhou Menghan,Zhou Menghan,PERSON,0.0,0.0,en,1.0
 Yan Yimo,Yan Yimo,PERSON,0.0,0.0,en,1.0
 Gao Quan,Gao Quan,PERSON,-0.025,0.2,en,1.0
-Liang Hao｜Executive,Liang Hao｜Executive,PERSON,0.0,0.13333333333333333,en,1.0
 Xiaomi Youpin,Xiaomi Youpin,PERSON,0.08333333333333333,0.5388888888888889,en,1.0
 Porsche Macan,Porsche Macan,PERSON,0.11704545454545454,0.4193181818181818,en,1.0
 Zheng Hualiang,Zheng Hualiang,PERSON,0.0,0.13333333333333333,en,1.0
@@ -833,9 +833,9 @@ Lin Tie,Lin Tie,PERSON,0.0,0.0,en,1.0
 Song Tianlai,Song Tianlai,PERSON,0.22916666666666666,0.41666666666666663,en,1.0
 Yan Qiang,Yan Qiang,PERSON,-0.3333333333333333,0.6666666666666666,en,1.0
 Meituan Longzhu,Meituan Longzhu,PERSON,-0.03333333333333333,0.3666666666666667,en,1.0
-Jiang Yuchuan,Jiang Yuchuan,PERSON,-0.08333333333333333,0.45,en,1.0
 Ji Nu,Ji Nu,PERSON,0.1,0.2,en,1.0
 Yao Nu,Yao Nu,PERSON,0.1,0.2,en,1.0
+Zheng Nan,Zheng Nan,PERSON,0.1,0.2,en,1.0
 Feng Xiaogang,Feng Xiaogang,PERSON,-0.1,0.2,en,1.0
 Waldorf Astoria Chengdu,Waldorf Astoria Chengdu,PERSON,0.0,0.0,en,1.0
 Tongming Street,Tongming Street,PERSON,0.0,0.0,en,1.0
@@ -848,7 +848,7 @@ Li Zhenling,Li Zhenling,PERSON,0.175,0.5125,en,1.0
 Shi Jianquan,Shi Jianquan,PERSON,-0.1,0.2,en,1.0
 Pingtung Jiadong,Pingtung Jiadong,PERSON,0.35714285714285715,0.7142857142857143,en,1.0
 camellia oleifera,camellia oleifera,PERSON,0.0,0.0,en,1.0
-Zheng Nan,Zheng Nan,PERSON,0.1,0.2,en,1.0
+Ye Nan,Ye Nan,PERSON,0.1,0.2,en,1.0
 Gangshan Qieyu,Gangshan Qieyu,PERSON,0.2,0.2,en,1.0
 Lane 4,Lane 4,PERSON,0.0,0.0,en,1.0
 Cai Zhiming,Cai Zhiming,PERSON,0.0,0.25,en,1.0
@@ -858,7 +858,7 @@ Qingtai Mikra,Qingtai Mikra,PERSON,0.0,0.0,en,1.0
 Xiaomi Lei Jun,Xiaomi Lei Jun,PERSON,0.14411616161616161,0.5277777777777778,en,1.0
 Yayun Bay,Yayun Bay,PERSON,0.08673469387755103,0.36377551020408166,en,1.0
 Jade Bird,Jade Bird,PERSON,0.05357142857142857,0.40714285714285714,en,1.0
-Ye Nan,Ye Nan,PERSON,0.1,0.2,en,1.0
+Jiang Yuchuan,Jiang Yuchuan,PERSON,-0.08333333333333333,0.45,en,1.0
 Qiu Nan,Qiu Nan,PERSON,-0.25,0.75,en,1.0
 Zhenzhen Janice,Zhenzhen Janice,PERSON,0.02,0.3685714285714286,en,1.0
 Zhou Dexuan,Zhou Dexuan,PERSON,0.4333333333333333,0.7333333333333333,en,1.0
@@ -1013,9 +1013,9 @@ Andrew Garbarino,Andrew Garbarino,PERSON,0.0,0.0,en,1.0
 John Moolenaar,John Moolenaar,PERSON,0.0,0.0,en,1.0
 Hong Daozi,Hong Daozi,PERSON,0.0,0.0,en,1.0
 Xiaomi Pengcheng N90 Max,Xiaomi Pengcheng N90 Max,PERSON,0.11666666666666665,0.18333333333333335,en,1.0
+Scottish Rain,Scottish Rain,PERSON,0.0,0.0,en,1.0
 Fei Feima,Fei Feima,PERSON,0.0,0.0,en,1.0
 Marilyn Monroe,Marilyn Monroe,PERSON,0.1,0.15,en,1.0
-Scottish Rain,Scottish Rain,PERSON,0.0,0.0,en,1.0
 Katie Gorsak,Katie Gorsak,PERSON,0.3875,0.75,en,1.0
 Chen Qingren,Chen Qingren,PERSON,-0.015000000000000013,0.24333333333333335,en,1.0
 Zhang Kun’s,Zhang Kun’s,PERSON,0.0,0.4,en,1.0
